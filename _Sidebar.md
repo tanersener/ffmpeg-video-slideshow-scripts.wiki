@@ -1,2 +1,2 @@
 [[Home]]
-[[Speedup]]
+ - [[Speed Up]]

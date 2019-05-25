@@ -4,15 +4,15 @@ These statistics are for informational purposes only, use them to see the perfor
 
 |        | duration (seconds) | memory usage (MB) |
 | :----: | :----: | :----: |
-| blurred_background.sh | 50 | 5007 |
-| logo_overlay_and_zoom.sh | 36 | 4941 |
-| moving_text.sh | 36 | 4920 | 
-| object_animation.sh | 45 | 4966 | 
-| push_box_horizontal.sh | 18 | 7131 | 
-| push_box_vertical.sh | 18 | 7124 | 
-| sliding_bars_horizontal.sh | 19 | 5414 | 
-| sliding_bars_vertical.sh | 22 | 5545 | 
-| zoom_in_and_pan_with_fade_in_out_one.sh | 43 | 5019 | 
-| zoom_in_and_pan_with_fade_in_out_two.sh | 46 | 5019 | 
-| zoom_out_and_pan_with_fade_in_out_one.sh | 41 | 5019 | 
-| zoom_out_and_pan_with_fade_in_out_two.sh | 39 | 5575 |
+| blurred_background.sh | 27 | 4746 |
+| logo_overlay_and_zoom.sh | 10 | 4725 |
+| moving_text.sh | 10 | 4709 | 
+| object_animation.sh | 13 | 4755 | 
+| push_box_horizontal.sh | 6 | 5554 | 
+| push_box_vertical.sh | 6 | 5554 | 
+| sliding_bars_horizontal.sh | 6 | 4845 | 
+| sliding_bars_vertical.sh | 7 | 4881 | 
+| zoom_in_and_pan_with_fade_in_out_one.sh | 15 | 4754 | 
+| zoom_in_and_pan_with_fade_in_out_two.sh | 14 | 4961 | 
+| zoom_out_and_pan_with_fade_in_out_one.sh | 15 | 4754 | 
+| zoom_out_and_pan_with_fade_in_out_two.sh | 14 | 4961 |

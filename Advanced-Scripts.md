@@ -1,10 +1,9 @@
 Advanced Scripts statistics using default settings. 
 
-These statistics are for informational purposes only, use them to see the performance difference between scripts and screen modes.
+These statistics are for informational purposes only, use them to see the performance difference between the scripts.
 
-### Duration (seconds)
-|        | center | crop | scale | blur |
-| :----: | :----: | :----: | :----: | :----: |
+|        | duration (seconds) | memory usage (MB) |
+| :----: | :----: | :----: |
 | blurred_background.sh | 36 | - | - | - | 
 | logo_overlay_and_zoom.sh | 23 | 25 | 24 | 38 | 
 | moving_text.sh | 24 | 25 | 25 | 38 | 

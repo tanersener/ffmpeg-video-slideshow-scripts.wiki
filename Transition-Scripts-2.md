@@ -26,7 +26,7 @@ These statistics are for informational purposes only, use them to see the perfor
 | fade_in_two.sh | 4 | 4689 |
 | push_horizontal.sh | 7 | 5803 |
 | push_vertical.sh | 7 | 5810 |
-| rotate.sh |  |  |
+| rotate.sh | 5 | 4801 |
 | spin_blur_rotation.sh | 10 | 4802 |
 | wipe_in_horizontal.sh | 4 | 4688 |
 | wipe_in_vertical.sh | 3 | 4688 |

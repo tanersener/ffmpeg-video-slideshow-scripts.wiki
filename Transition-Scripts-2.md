@@ -4,33 +4,31 @@ These statistics are for informational purposes only, use them to see the perfor
 
 |        | duration (seconds) | memory usage (MB) |
 | :----: | :----: | :----: |
-| bars_horizontal_one.sh |  |  |
-| bars_horizontal_two.sh |  |  |
-| bars_vertical_one.sh |  |  |
-| bars_vertical_two.sh |  |  |
-| box_in_horizontal.sh |  |  |
-| box_in_vertical.sh |  |  |
-| checkerboard.sh |  |  |
-| clock.sh |  |  |
-| collapse_both.sh |  |  |
-| collapse_circular.sh |  |  |
-| collapse_horizontal.sh |  |  |
-| collapse_vertical.sh |  |  |
-| cover_horizontal.sh |  |  |
-| cover_vertical.sh |  |  |
-| expand_both.sh |  |  |
-| expand_circular.sh |  |  |
-| expand_horizontal.sh |  |  |
-| expand_vertical.sh |  |  |
-| fade_in_one.sh |  |  |
-| fade_in_two.sh |  |  |
-| push_horizontal.sh |  |  |
-| push_vertical.sh |  |  |
+| bars_horizontal_one.sh | 10 | 4712 |
+| bars_horizontal_two.sh | 16 | 4709 |
+| bars_vertical_one.sh | 9 | 4709 |
+| bars_vertical_two.sh | 16 | 4709 |
+| box_in_horizontal.sh | 7 | 5593 |
+| box_in_vertical.sh | 7 | 5593 |
+| checkerboard.sh | 21 | 4709 |
+| clock.sh | 14 | 4709 |
+| collapse_both.sh | 17 | 4709 |
+| collapse_circular.sh | 10 | 4693 |
+| collapse_horizontal.sh | 11 | 4709 |
+| collapse_vertical.sh | 12 | 4709 |
+| cover_horizontal.sh | 8 | 4709 |
+| cover_vertical.sh | 7 | 4709 |
+| expand_both.sh | 19 | 4709 |
+| expand_circular.sh | 8 | 4693 |
+| expand_horizontal.sh | 12 | 4709 |
+| expand_vertical.sh | 13 | 4709 |
+| fade_in_one.sh | 10 | 4709 |
+| fade_in_two.sh | 4 | 4689 |
+| push_horizontal.sh | 7 | 5803 |
+| push_vertical.sh | 7 | 5810 |
 | rotate.sh |  |  |
-| spin_blur_rotation.sh |  |  |
-| stack_horizontal.sh |  |  |
-| stack_vertical.sh |  |  |
-| wipe_in_horizontal.sh |  |  |
-| wipe_in_vertical.sh |  |  |
-| wipe_out_horizontal.sh |  |  |
-| wipe_out_vertical.sh |  |  |
+| spin_blur_rotation.sh | 10 | 4802 |
+| wipe_in_horizontal.sh | 4 | 4688 |
+| wipe_in_vertical.sh | 3 | 4688 |
+| wipe_out_horizontal.sh | 3 | 4689 |
+| wipe_out_vertical.sh | 4 | 4689 |

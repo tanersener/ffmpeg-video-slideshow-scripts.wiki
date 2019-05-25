@@ -1,6 +1,6 @@
 Transition Scripts statistics using default settings. 
 
-These statistics are for informational purposes only, use them to see the performance difference between scripts and screen modes.
+These statistics are for informational purposes only, use them to see the performance difference between the scripts.
 
 |        | duration (seconds) | memory usage (MB) |
 | :----: | :----: | :----: |

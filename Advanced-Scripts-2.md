@@ -4,7 +4,7 @@ These statistics are for informational purposes only, use them to see the perfor
 
 |        | duration (seconds) | memory usage (MB) |
 | :----: | :----: | :----: |
-| blurred_background.sh | 27 | 4746 |
+| blurred_background.sh | 26 | 4812 |
 | logo_overlay_and_zoom.sh | 10 | 4725 |
 | moving_text.sh | 10 | 4709 | 
 | object_animation.sh | 13 | 4755 | 
